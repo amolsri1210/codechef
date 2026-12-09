@@ -1,0 +1,12 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main() {
+     int a,b,c;
+     cin>>a>>b>>c;
+     if((a>=35)&&(b>=35)&&(c>=35)&&(a+b+c>=120)){
+         cout<<"Pass"<<endl;
+     }
+     else{
+         cout<<"Fail"<<endl;
+     }
+}
